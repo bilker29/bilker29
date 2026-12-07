@@ -1,6 +1,6 @@
 <!-- Animated Header Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:06b6d4&height=220&section=header&text=Billy%20Wicaksono&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Informatics%20Engineering%20%7C%20Software%20Engineer%20%26%20IT%20Infrastructure&descAlignY=58&descSize=16" width="100%" />
+  <img src="./.github/assets/header.svg" width="100%" alt="Billy Wicaksono Banner" />
 </div>
 
 <!-- Animated Typing SVG -->
@@ -109,22 +109,19 @@ community:
 
 ### 📊 GitHub Analytics
 
-<div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=bilker29&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38bdf8&icon_color=38bdf8&text_color=e2e8f0" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bilker29&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38bdf8&text_color=e2e8f0" />
-</div>
+<p align="center">
+  <img src="https://img.shields.io/github/followers/bilker29?label=Followers&style=for-the-badge&color=0ea5e9&labelColor=0f172a&logo=github" />
+  <img src="https://img.shields.io/github/stars/bilker29?label=Total%20Stars&style=for-the-badge&color=38bdf8&labelColor=0f172a&logo=github" />
+  <img src="https://img.shields.io/badge/Repositories-16+-0284c7?style=for-the-badge&labelColor=0f172a&logo=git&logoColor=white" />
+</p>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=bilker29&theme=tokyonight&hide_border=true&background=0F172A&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=bilker29&theme=tokyo-night&bg_color=0f172a&color=38bdf8&line=38bdf8&point=ffffff&area=true&hide_border=true" width="95%" />
 </div>
 
 ---
 
 <!-- Animated Footer -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:1e3a8a,100:0f172a&height=100&section=footer" width="100%" />
+  <img src="./.github/assets/footer.svg" width="100%" alt="Footer Banner" />
 </div>
