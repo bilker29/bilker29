@@ -1,57 +1,114 @@
-<svg width="100%" height="200" viewBox="0 0 1200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="100%" height="220" viewBox="0 0 1200 220" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="0%" stop-color="#050811"/>
       <stop offset="50%" stop-color="#0f172a"/>
       <stop offset="100%" stop-color="#1e3a8a"/>
     </linearGradient>
     <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.3"/>
-      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.5"/>
-      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0.3"/>
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.25"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.2"/>
+      <stop offset="50%" stop-color="#06b6d4" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0.2"/>
     </linearGradient>
     <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#ffffff"/>
       <stop offset="50%" stop-color="#38bdf8"/>
       <stop offset="100%" stop-color="#a5f3fc"/>
     </linearGradient>
+    <linearGradient id="meteorGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="70%" stop-color="#38bdf8" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="1"/>
+    </linearGradient>
+    <radialGradient id="glowAura" cx="50%" cy="45%" r="40%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+    </radialGradient>
   </defs>
 
-  <rect width="1200" height="200" rx="16" fill="url(#bgGrad)"/>
+  <!-- Background -->
+  <rect width="1200" height="220" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="220" rx="16" fill="url(#glowAura)"/>
 
-  <!-- Subtle Grid -->
-  <path d="M0 40 H1200 M0 80 H1200 M0 120 H1200 M0 160 H1200" stroke="#1e293b" stroke-width="1" opacity="0.5"/>
-  <path d="M150 0 V200 M300 0 V200 M450 0 V200 M600 0 V200 M750 0 V200 M900 0 V200 M1050 0 V200" stroke="#1e293b" stroke-width="1" opacity="0.5"/>
+  <!-- Subtle Cyber Grid -->
+  <path d="M0 44 H1200 M0 88 H1200 M0 132 H1200 M0 176 H1200" stroke="#1e293b" stroke-width="1" opacity="0.4"/>
+  <path d="M150 0 V220 M300 0 V220 M450 0 V220 M600 0 V220 M750 0 V220 M900 0 V220 M1050 0 V220" stroke="#1e293b" stroke-width="1" opacity="0.4"/>
 
-  <!-- Animated Wave -->
-  <path fill="url(#waveGrad1)" d="M0,150 C300,190 600,110 900,150 C1050,170 1150,140 1200,130 L1200,200 L0,200 Z">
-    <animate attributeName="d" dur="8s" repeatCount="indefinite"
-      values="M0,150 C300,190 600,110 900,150 C1050,170 1150,140 1200,130 L1200,200 L0,200 Z;
-              M0,135 C300,105 600,185 900,135 C1050,115 1150,160 1200,150 L1200,200 L0,200 Z;
-              M0,150 C300,190 600,110 900,150 C1050,170 1150,140 1200,130 L1200,200 L0,200 Z"/>
+  <!-- Twinkling Stars -->
+  <circle cx="80" cy="35" r="1.5" fill="#e2e8f0">
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="2.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="210" cy="65" r="2" fill="#38bdf8">
+    <animate attributeName="opacity" values="0.9;0.2;0.9" dur="3.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="340" cy="28" r="1.2" fill="#ffffff">
+    <animate attributeName="opacity" values="0.3;0.9;0.3" dur="2.1s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="480" cy="48" r="1.8" fill="#a5f3fc">
+    <animate attributeName="opacity" values="0.8;0.1;0.8" dur="4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="720" cy="32" r="1.5" fill="#ffffff">
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="3.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="880" cy="58" r="2" fill="#38bdf8">
+    <animate attributeName="opacity" values="1;0.2;1" dur="2.8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1010" cy="38" r="1.5" fill="#e2e8f0">
+    <animate attributeName="opacity" values="0.2;0.95;0.2" dur="3.1s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1130" cy="72" r="2.2" fill="#06b6d4">
+    <animate attributeName="opacity" values="0.85;0.15;0.85" dur="2.6s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Shooting Meteors -->
+  <g opacity="0">
+    <line x1="0" y1="0" x2="65" y2="28" stroke="url(#meteorGrad)" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="65" cy="28" r="2" fill="#ffffff"/>
+    <animateTransform attributeName="transform" type="translate" from="120 -20" to="420 140" dur="3.5s" begin="0s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.75;1" dur="3.5s" begin="0s" repeatCount="indefinite"/>
+  </g>
+
+  <g opacity="0">
+    <line x1="0" y1="0" x2="80" y2="34" stroke="url(#meteorGrad)" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="80" cy="34" r="2.2" fill="#a5f3fc"/>
+    <animateTransform attributeName="transform" type="translate" from="780 -30" to="1120 150" dur="4.2s" begin="1.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.75;1" dur="4.2s" begin="1.4s" repeatCount="indefinite"/>
+  </g>
+
+  <g opacity="0">
+    <line x1="0" y1="0" x2="50" y2="22" stroke="url(#meteorGrad)" stroke-width="1.5" stroke-linecap="round"/>
+    <circle cx="50" cy="22" r="1.5" fill="#ffffff"/>
+    <animateTransform attributeName="transform" type="translate" from="460 -15" to="700 110" dur="5s" begin="2.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.9;0.9;0" keyTimes="0;0.15;0.75;1" dur="5s" begin="2.8s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- Animated Waves (2 Layers) -->
+  <path fill="url(#waveGrad2)" d="M0,165 C280,125 580,205 900,160 C1060,138 1140,175 1200,165 L1200,220 L0,220 Z">
+    <animate attributeName="d" dur="10s" repeatCount="indefinite"
+      values="M0,165 C280,125 580,205 900,160 C1060,138 1140,175 1200,165 L1200,220 L0,220 Z;
+              M0,150 C280,195 580,120 900,170 C1060,190 1140,145 1200,155 L1200,220 L0,220 Z;
+              M0,165 C280,125 580,205 900,160 C1060,138 1140,175 1200,165 L1200,220 L0,220 Z"/>
   </path>
 
-  <!-- Floating Particles -->
-  <circle cx="120" cy="50" r="3" fill="#38bdf8" opacity="0.8">
-    <animate attributeName="cy" values="50;35;50" dur="4s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="1050" cy="60" r="4" fill="#06b6d4" opacity="0.7">
-    <animate attributeName="cy" values="60;40;60" dur="5s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="920" cy="40" r="2.5" fill="#93c5fd" opacity="0.8">
-    <animate attributeName="cy" values="40;55;40" dur="3.5s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="240" cy="140" r="3" fill="#38bdf8" opacity="0.6">
-    <animate attributeName="cy" values="140;120;140" dur="4.5s" repeatCount="indefinite"/>
-  </circle>
+  <path fill="url(#waveGrad1)" d="M0,170 C300,205 600,130 900,170 C1050,190 1150,155 1200,148 L1200,220 L0,220 Z">
+    <animate attributeName="d" dur="7.5s" repeatCount="indefinite"
+      values="M0,170 C300,205 600,130 900,170 C1050,190 1150,155 1200,148 L1200,220 L0,220 Z;
+              M0,152 C300,120 600,198 900,152 C1050,135 1150,175 1200,168 L1200,220 L0,220 Z;
+              M0,170 C300,205 600,130 900,170 C1050,190 1150,155 1200,148 L1200,220 L0,220 Z"/>
+  </path>
 
   <!-- Main Title -->
-  <text x="600" y="92" text-anchor="middle" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="48" font-weight="800" fill="url(#textGrad)" letter-spacing="2">
+  <text x="600" y="98" text-anchor="middle" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="50" font-weight="800" fill="url(#textGrad)" letter-spacing="3">
     BILLY WICAKSONO
   </text>
 
   <!-- Subtitle -->
-  <text x="600" y="130" text-anchor="middle" font-family="Fira Code, Consolas, monospace" font-size="16" font-weight="500" fill="#94a3b8" letter-spacing="1.5">
+  <text x="600" y="136" text-anchor="middle" font-family="Fira Code, Consolas, monospace" font-size="16" font-weight="500" fill="#cbd5e1" letter-spacing="1.5">
     Informatics Engineering  |  Software Engineer  |  IT Infrastructure
   </text>
 </svg>
