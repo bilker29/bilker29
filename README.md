@@ -49,7 +49,34 @@ community:
 
 ---
 
-### 📄 CV Highlights
+### 🚀 Featured Technical Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>🔐 VERIDEX</b> <i>(Monad Blitz Hackathon)</i><br/>
+      AI-powered &amp; blockchain verifiable credentialing platform using <b>Next.js, Gemini 1.5 Flash API, and Solidity (Monad Testnet)</b> with Merkle Tree anchoring &amp; SHA-256 verification.
+    </td>
+    <td width="50%" valign="top">
+      <b>🌾 PUSTANI</b><br/>
+      Scalable microservices agricultural library deployed on <b>AWS</b> using <b>Docker, Nginx API Gateway, Java, PHP, MySQL</b>, and automated <b>GitHub Actions CI/CD</b>.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>🎮 Otty Sobat Siaga Banjir</b><br/>
+      2D interactive educational disaster preparedness game for children aged 6–12 featuring quizzes &amp; emergency kit sorting simulations.
+    </td>
+    <td width="50%" valign="top">
+      <b>🌐 Enterprise Network (Sentani Airport)</b><br/>
+      Multi-department network topology in <b>Cisco Packet Tracer</b> with VLAN segmentation, inter-VLAN routing, DHCP, and OSPF.
+    </td>
+  </tr>
+</table>
+
+---
+
+### 📄 Experience & Achievements
 
 <details open>
 <summary><b>💼 Work & Teaching Experience</b></summary>
@@ -61,17 +88,6 @@ community:
 | **Laboratory Assistant (Programming 1)** | Universitas Pasundan | 2026 | Mentored undergraduates in Java, algorithms, data structures & debugging. |
 | **Teaching Assistant & Examiner (Web Tech)** | Universitas Pasundan | 2025 | Evaluated HTML, CSS, PHP & database architecture for technical assessments. |
 | **IT Assistant (Intern)** | PT Suzuki Sejahtera Buana Trada | 2022 | Hardware maintenance, OS installation, network troubleshooting & data migration. |
-
-</details>
-
-<details>
-<summary><b>🚀 Featured Technical Projects</b></summary>
-<br/>
-
-- **VERIDEX** *(Monad Blitz Hackathon)* — AI-powered & blockchain verifiable credentialing platform using **Next.js, Gemini 1.5 Flash API, and Solidity (Monad Testnet)** with Merkle Tree anchoring & SHA-256 verification.
-- **PUSTANI** — Scalable microservices agricultural library deployed on **AWS** using **Docker, Nginx API Gateway, Java, PHP, MySQL**, and automated **GitHub Actions CI/CD**.
-- **Otty Sobat Siaga Banjir** — 2D interactive educational disaster preparedness game for children aged 6–12 featuring quizzes & emergency kit sorting simulations.
-- **Enterprise Network Infrastructure (Sentani Airport)** — Multi-department network topology in **Cisco Packet Tracer** with VLAN segmentation, inter-VLAN routing, DHCP, and OSPF.
 
 </details>
 
