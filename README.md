@@ -145,6 +145,10 @@ community:
 </p>
 
 <div align="center">
+  <img src="./.github/assets/stats.svg" width="95%" alt="Core Engineering & Infrastructure Proficiency" />
+</div>
+
+<div align="center">
   <img src="https://streak-stats.demolab.com?user=bilker29&theme=tokyonight&hide_border=true&background=0F172A&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
 </div>
 
